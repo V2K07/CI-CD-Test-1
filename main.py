@@ -1,0 +1,1 @@
+print("This is sample GitHub file commited")
